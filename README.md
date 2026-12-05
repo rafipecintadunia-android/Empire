@@ -1,126 +1,62 @@
-<div align="center"><img width="125" src="src/assets/icon.png"></div>
-
 <div align="center">
+  <h1>Starkiller</h1>
+  <p>Aplikasi Web Modern yang dibangun menggunakan JavaScript & VueJS.</p>
 
-[![Donate](https://img.shields.io/badge/Donate-Sponsor-blue?style=plastic&logo=github)](https://github.com/sponsors/BC-SECURITY)
-[![Docs](https://img.shields.io/badge/Wiki-Docs-green?style=plastic&logo=wikipedia)](https://bc-security.gitbook.io/empire-wiki/)
-[![Twitter URL](https://img.shields.io/twitter/follow/BCSecurity1?style=plastic&logo=twitter)](https://twitter.com/BCSecurity1)
-[![YouTube URL](https://img.shields.io/youtube/channel/views/UCIV4xSntF1h1bvFt8SUfzZg?style=plastic&logo=youtube)](https://www.youtube.com/channel/UCIV4xSntF1h1bvFt8SUfzZg)
-[![Discord](https://img.shields.io/discord/716165691383873536?style=plastic&logo=discord)](https://discord.gg/P8PZPyf)
-[![Donate](https://img.shields.io/badge/Donate-Sponsor-blue?style=plastic&logo=github)](https://github.com/sponsors/BC-SECURITY)
-[![Blog](https://img.shields.io/badge/Blog-Read%20me-orange?style=plastic&logo=wordpress)](https://www.bc-security.org/blog)
-[![Twitter URL](https://img.shields.io/twitter/follow/BCSecurity?style=plastic&logo=twitter)](https://twitter.com/BCSecurity)
-[![Twitter URL](https://img.shields.io/twitter/follow/EmpireC2Project?style=plastic&logo=twitter)](https://twitter.com/EmpireC2Project)
-[![YouTube URL](https://img.shields.io/youtube/channel/views/UCIV4xSntF1h1bvFt8SUfzZg?style=plastic&logo=youtube)](https://www.youtube.com/channel/UCIV4xSntF1h1bvFt8SUfzZg)
-[![LinkedIn](https://img.shields.io/badge/Linkedin-blue?style=plastic&logo=linkedin&logoColor=#0A66C2)](https://www.linkedin.com/company/bc-security/)
-
+  <p>
+    <a href="https://github.com{GITHUB_USER}/Starkiller/blob/main/LICENSE">
+      <img src="https://shields.io" alt="License">
+    </a>
+    <a href="https://github.com{GITHUB_USER}/Starkiller/blob/main/CONTRIBUTING.md">
+      <img src="https://shields.io" alt="Contributing">
+    </a>
+    <a href="https://github.com{GITHUB_USER}">
+      <img src="https://shields.io{GITHUB_USER}-lightgrey?logo=github" alt="Follow">
+    </a>
+  </p>
 </div>
 
-# Starkiller
+---
 
-Starkiller is a Frontend for [Powershell Empire](https://github.com/BC-SECURITY/Empire/). It is a web application written in VueJS. If you'd like to contribute please follow the [Contribution guide](/CONTRIBUTING.md). If you'd like to request a feature or report a bug, please follow the [Issue template](/.github/ISSUE_TEMPLATE.md).
+## 📖 Tentang Proyek
 
-# Getting Started
+**Starkiller** adalah antarmuka frontend berbasis web yang dikembangkan menggunakan **VueJS** dan **Vite**. Jika Anda ingin berkontribusi, silakan baca [Panduan Kontribusi](CONTRIBUTING.md).
 
-As of Empire 5.0 and Starkiller 2.0, you no longer need to install Starkiller or build it from source.
-It is prepackaged in Empire as a submodule and served via Empire's API.
+## ✨ Fitur Utama
 
-## Sponsors
-<div align="center">
+* **Antarmuka Modern & Responsif:** Dibangun dengan komponen Vue yang cepat dan ringan.
+* **Manajemen Modul:** Kemudahan mengatur dan memantau konfigurasi secara langsung.
+* **Performa Tinggi:** Menggunakan `pnpm` dan `Vite` untuk proses kompilasi yang cepat.
 
-[<img src="https://github.com/user-attachments/assets/604fbb97-4641-4a15-a6ba-039f67694f15" width="200"/>](https://www.route4me.com//)
-</div>
-<!---https://github-production-user-asset-6210df.s3.amazonaws.com/20302208/354655875-3497ee72-324a-4b8a-a14b-37748115997d.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240802%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240802T160658Z&X-Amz-Expires=300&X-Amz-Signature=68f78dde4457cc5bc6642dce601e1fd439252e2796b3ebe8d8d47e17625acd9a&X-Amz-SignedHeaders=host&actor_id=20302208&key_id=0&repo_id=276544505" width="100"/>](https://twitter.com/joehelle)
-</div>
---->
+## 🛠️ Build dan Jalankan dari Source
 
-# Sponsorship and extra features
+### Prasyarat
+* **Node.js** 22+
+* **pnpm** 11+
 
-[Sponsoring](https://github.com/sponsors/BC-SECURITY/) at the `Individual` level will give access to extra features.
-At the moment, the extra Starkiller sponsorship features include:
-
-## Process Browser
-
-Browse the running processes on an agent's host from the Processes tab.
-
-  <div align="left"><img width="800" src="docs/images/process_browser.gif"></div>
-
-## Modify Module Scripts
-
-Edit a module's script in an in-browser editor before executing it.
-
-  <div align="left"><img width="800" src="docs/images/modify_module_scripts.gif"></div>
-
-## Enable/Disable Modules
-
-Bulk-select modules and toggle their availability from the Modules page.
-
-  <div align="left"><img width="800" src="docs/images/enable_disable_modules.gif"></div>
-
-## IP Filtering
-
-Allow and deny lists controlling which source addresses Empire accepts agent traffic from.
-
-  <div align="left"><img width="800" src="docs/images/ip_filtering.png"></div>
-
-There is also a collection of Empire plugins available via sponsorship.
-
-Thanks to our sponsors the following features which started as sponsor features have been moved to the public and kali builds.
-
-- File browser
-- Popout windows
-- Chat widget
-- Bypass management
-- Malleable profile management
-- Dashboard
-- Graph View
-
-## Build and run from source
-
-Prerequisites:
-
-- [Node.js](http://nodejs.org/) 22+.
-- [pnpm](https://pnpm.io/installation) 11+.
-
-The exact pnpm version is pinned via the `packageManager` field in `package.json`.
-Run `corepack enable` once and Corepack will automatically use the pinned version;
-otherwise install pnpm 11+ manually.
-
-```
+### Instalasi Dependensi
+```bash
 pnpm install
 ```
 
-### Compile and hot-reload for development
-
-```
+### Menjalankan Mode Pengembangan (Hot-Reload)
+```bash
 pnpm dev
 ```
 
-### Compile and minify for production
-
-```
+### Kompilasi untuk Produksi (Minify)
+```bash
 pnpm build
 ```
 
-### Run end-to-end tests
-
-```
+### Menjalankan End-to-End Tests
+```bash
 pnpm test:e2e
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md#running-tests) for the testing workflow.
+## 📝 Changelog
 
-## Changelog
+Detail perubahan untuk setiap rilis didokumentasikan di file [CHANGELOG.md](CHANGELOG.md).
 
-Detailed changes for each release are documented in the [changelog](./CHANGELOG.md).
+## 📄 Lisensi
 
-## Stay In Touch
-
-- [Twitter](https://twitter.com/bcsecurity1)
-- [Blog](https://bc-security.org/blog)
-
-## License
-
-[MIT](http://opensource.org/licenses/MIT)
-
-Copyright (c) 2021 BC Security
+Proyek ini dilisensikan di bawah [MIT License](LICENSE) - Copyright (c) 2026 **rafi-pecinta-android**.
