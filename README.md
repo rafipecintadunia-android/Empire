@@ -59,4 +59,4 @@ Detail perubahan untuk setiap rilis didokumentasikan di file [CHANGELOG.md](CHAN
 
 ## 📄 Lisensi
 
-Proyek ini dilisensikan di bawah [MIT License](LICENSE) - Copyright (c) 2026 **rafi-pecinta-android**.
+Proyek ini dilisensikan di bawah [MIT License](LICENSE) - Copyright (c) 2026 **rafipecintadunia-android**.
