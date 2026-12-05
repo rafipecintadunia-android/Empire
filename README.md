@@ -1,21 +1,17 @@
 <div align="center">
+  <img src="docs/images/ip_filtering.png" alt="Starkiller Logo" width="180"><br>
   <h1>Starkiller</h1>
   <p>Frontend Web Modern untuk Manajemen Sistem & Integrasi Multi-Bahasa (VueJS, Python, Java, PowerShell).</p>
 
   <p>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="License">
-    </a>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Contributing">
-    </a>
-    <img src="https://shields.io" alt="VueJS">
-    <img src="https://shields.io" alt="Python">
-    <img src="https://shields.io" alt="Java">
-    <img src="https://shields.io" alt="PowerShell">
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Follow">
-    </a>
+    <a href="LICENSE"><strong>📄 MIT License</strong></a> •
+    <a href="CONTRIBUTING.md"><strong>🤝 Contributing</strong></a> •
+    <a href="CHANGELOG.md"><strong>📝 Changelog</strong></a> •
+    <a href="https://github.com"><strong>👤 @rafipecintadunia-android</strong></a>
+  </p>
+
+  <p>
+    <code>Vue.js 3</code> • <code>Python 3</code> • <code>Java 17+</code> • <code>PowerShell 7+</code>
   </p>
 </div>
 
