@@ -2,6 +2,12 @@
 
 Semua perubahan penting pada proyek ini akan didokumentasikan dalam file ini.
 
+## - 2026-12-06
+### Ditambahkan
+- Dukungan **Fedora Linux**: Skrip instalasi otomatis DNF & pengecekan SELinux (`scripts/fedora/setup-fedora.sh`).
+- Konfigurasi layanan latar belakang **Systemd** untuk Fedora (`scripts/fedora/starkiller-fedora.service`).
+- Pembaruan dokumentasi integrasi Fedora pada `README.md`.
+
 ## - 2026-12-05
 ### Ditambahkan
 - Integrasi skrip utilitas **Python** (`scripts/python/starkiller_check.py`).

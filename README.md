@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/images/ip_filtering.png" alt="Starkiller Logo" width="180"><br>
   <h1>Starkiller</h1>
-  <p>Frontend Web Modern untuk Manajemen Sistem & Integrasi Multi-Bahasa (VueJS, Python, Java, PowerShell).</p>
+  <p>Frontend Web Modern untuk Manajemen Sistem & Integrasi Multi-Platform (VueJS, Python, Java, PowerShell & Fedora Linux).</p>
 
   <p>
     <a href="LICENSE"><strong>📄 MIT License</strong></a> •
@@ -11,7 +11,7 @@
   </p>
 
   <p>
-    <code>Vue.js 3</code> • <code>Python 3</code> • <code>Java 17+</code> • <code>PowerShell 7+</code>
+    <code>Vue.js 3</code> • <code>Python 3</code> • <code>Java 17+</code> • <code>PowerShell 7+</code> • <code>Fedora Linux</code>
   </p>
 </div>
 
@@ -19,7 +19,7 @@
 
 ## 📖 Tentang Starkiller
 
-**Starkiller** adalah antarmuka frontend berbasis web yang dibangun menggunakan **VueJS** dan **Vite**, dilengkapi dengan modul utilitas pendukung dalam **Python**, **Java**, dan **PowerShell** untuk memudahkan pemantauan serta otomatisasi alur kerja.
+**Starkiller** adalah antarmuka frontend berbasis web yang dibangun menggunakan **VueJS** dan **Vite**, dilengkapi dengan modul utilitas pendukung dalam **Python**, **Java**, **PowerShell**, serta skrip otomatisasi khusus untuk **Fedora Linux**.
 
 ---
 
@@ -29,7 +29,22 @@
 * **Modify Module Scripts:** Mengedit dan menyesuaikan konfigurasi skrip langsung dari editor bawaan browser sebelum dijalankan.
 * **Enable/Disable Modules:** Mengaktifkan atau menonaktifkan modul secara massal dengan mudah.
 * **IP Filtering:** Mengatur daftar izin (*Allow*) dan blokir (*Deny*) alamat IP untuk mengontrol lalu lintas koneksi.
-* **Dukungan Utilitas Multi-Bahasa:** Dilengkapi skrip diagnostik bawaan untuk **Python**, **Java**, dan **PowerShell**.
+* **Dukungan Utilitas Multi-Bahasa & Fedora:** Dilengkapi skrip diagnostik bawaan untuk **Python**, **Java**, **PowerShell**, serta setup **Fedora (DNF & Systemd)**.
+
+---
+
+## 🐧 Instalasi & Layanan di Fedora Linux
+
+Repositori ini menyediakan skrip otomatisasi khusus untuk **Fedora Workstation / Server** di folder `scripts/fedora/`:
+
+### 1. Instalasi Otomatis Dependensi via DNF
+    chmod +x scripts/fedora/setup-fedora.sh
+    ./scripts/fedora/setup-fedora.sh
+
+### 2. Menjalankan sebagai Layanan Latar Belakang (Systemd)
+    sudo cp scripts/fedora/starkiller-fedora.service /etc/systemd/system/
+    sudo systemctl daemon-reload
+    sudo systemctl enable --now starkiller-fedora
 
 ---
 
