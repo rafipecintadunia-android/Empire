@@ -11,7 +11,7 @@ Terima kasih telah tertarik untuk berkontribusi pada proyek ini!
 
 ## Pengujian (Testing)
 Pastikan seluruh pengujian berjalan lancar sebelum mengajukan Pull Request:
-```bash
-pnpm install
-pnpm test:e2e
-```
+
+    pnpm install
+    pnpm test:e2e
+
