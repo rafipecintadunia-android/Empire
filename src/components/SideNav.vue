@@ -33,7 +33,15 @@
         <template v-for="item in items" :key="item.title">
           <!-- If there are no subItems, just a regular v-list-item is used -->
           <!-- for mini and full -->
-          <v-list-item v-if="!item.items" link :to="{ name: item.pathName }">
+          <v-list-item v-if="!item.items && item.external" link :href="item.external" target="_blank" rel="noopener">
+            <template #prepend>
+              <v-icon>{{ item.icon }}</v-icon>
+            </template>
+            <v-list-item-title>
+              {{ item.title }}
+            </v-list-item-title>
+          </v-list-item>
+          <v-list-item v-else-if="!item.items" link :to="{ name: item.pathName }">
             <template #prepend>
               <v-icon>{{ item.icon }}</v-icon>
             </template>
@@ -216,6 +224,7 @@ export default {
           ],
         },
         { title: "Notifications", pathName: "notifications", icon: "fa-bell" },
+        { title: "WhatsApp Web", icon: "fa-brands fa-whatsapp", external: "https://web.whatsapp.com" },
       ],
     };
   },
