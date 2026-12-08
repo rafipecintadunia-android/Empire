@@ -58,7 +58,7 @@
         class="text-body-small pa-2 justify-center"
         style="font-size: 0.8rem"
       >
-        <span class="mr-1">&copy; 2026 BC Security</span>
+        <span class="mr-1">&copy; 2026 Rafi Edition</span>
         <span class="mr-1">&middot;</span>
         <a
           class="mr-1"
